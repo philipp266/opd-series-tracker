@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="Пользователь" id="p1">
+    <mxGraphModel grid="1" page="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" value="Трекер сериалов" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;verticalAlign=top;spacingTop=10;fillColor=none;strokeColor=#000000;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="130" y="8" width="678" height="702" />
+        </mxCell>
+        <mxCell id="actor" value="Пользователь" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="27" y="300" width="46" height="74" />
+        </mxCell>
+        <mxCell id="uc1" value="UC-1&lt;br&gt;Изменить отметку&lt;br&gt;о просмотре серии" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="298" y="49" width="359" height="69" />
+        </mxCell>
+        <mxCell id="e5" source="actor" target="uc1" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc2" value="UC-2&lt;br&gt;Просмотреть статистику&lt;br&gt;просмотров" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="298" y="129" width="359" height="69" />
+        </mxCell>
+        <mxCell id="e7" source="actor" target="uc2" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc3" value="UC-3&lt;br&gt;Управление списками сериалов" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="298" y="209" width="359" height="69" />
+        </mxCell>
+        <mxCell id="e9" source="actor" target="uc3" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc4" value="UC-4&lt;br&gt;Управление списком друзей" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="298" y="289" width="359" height="69" />
+        </mxCell>
+        <mxCell id="e11" source="actor" target="uc4" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc5" value="UC-5&lt;br&gt;Обсудить серию" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="298" y="369" width="359" height="69" />
+        </mxCell>
+        <mxCell id="e13" source="actor" target="uc5" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc6" value="UC-6&lt;br&gt;Управление личными заметками" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="298" y="449" width="359" height="69" />
+        </mxCell>
+        <mxCell id="e15" source="actor" target="uc6" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc14" value="UC-14&lt;br&gt;Просмотреть тренды сериалов" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="298" y="529" width="359" height="69" />
+        </mxCell>
+        <mxCell id="e17" source="actor" target="uc14" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc15" value="UC-15&lt;br&gt;Открыть сведения о сериале&lt;br&gt;и его актёрском составе" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="298" y="609" width="359" height="69" />
+        </mxCell>
+        <mxCell id="e19" source="actor" target="uc15" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Детализация UC-1" id="p2">
+    <mxGraphModel grid="1" page="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" value="Трекер сериалов" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;verticalAlign=top;spacingTop=10;fillColor=none;strokeColor=#000000;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="130" y="8" width="675" height="503" />
+        </mxCell>
+        <mxCell id="actor" value="Пользователь" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="27" y="71" width="46" height="74" />
+        </mxCell>
+        <mxCell id="uc1" value="UC-1&lt;br&gt;Изменить отметку&lt;br&gt;о просмотре серии" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="158" y="75" width="265" height="72" />
+        </mxCell>
+        <mxCell id="uc7" value="UC-7&lt;br&gt;Проверить выбранную&lt;br&gt;серию" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="532" y="50" width="254" height="72" />
+        </mxCell>
+        <mxCell id="uc8" value="UC-8&lt;br&gt;Пересчитать прогресс&lt;br&gt;просмотра" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="532" y="159" width="254" height="72" />
+        </mxCell>
+        <mxCell id="uc9" value="UC-9&lt;br&gt;Оценить серию" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="163" y="300" width="240" height="66" />
+        </mxCell>
+        <mxCell id="uc2" value="UC-2&lt;br&gt;Просмотреть статистику&lt;br&gt;просмотров" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="526" y="300" width="252" height="66" />
+        </mxCell>
+        <mxCell id="e9" source="actor" target="uc1" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" source="uc1" target="uc7" edge="1" parent="1" value="«include»" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="-13" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" source="uc1" target="uc8" edge="1" parent="1" value="«include»" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="-10" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" source="uc9" target="uc1" edge="1" parent="1" value="«extend»" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;exitX=0.58;exitY=0;entryX=0.56;entryY=1;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="-35" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" source="uc2" target="uc1" edge="1" parent="1" value="«extend»" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;exitX=0.42;exitY=0;entryX=0.91;entryY=0.83;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ne12" value="UC-9 → UC-1: после обновления прогресса&lt;br&gt;[серия просмотрена и выбрана оценка]" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;shape=note;size=10;align=left;spacingLeft=8;fontSize=15;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="145" y="393" width="335" height="52" />
+        </mxCell>
+        <mxCell id="ne13" value="UC-2 → UC-1: после обновления прогресса&lt;br&gt;[пользователь открыл статистику]" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;shape=note;size=10;align=left;spacingLeft=8;fontSize=15;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="467" y="447" width="335" height="52" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Вариативность UC-1" id="p3">
+    <mxGraphModel grid="1" page="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" value="Трекер сериалов" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;verticalAlign=top;spacingTop=10;fillColor=none;strokeColor=#000000;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="130" y="8" width="678" height="285" />
+        </mxCell>
+        <mxCell id="uc1" value="UC-1&lt;br&gt;Изменить отметку&lt;br&gt;о просмотре серии" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="319" y="50" width="295" height="74" />
+        </mxCell>
+        <mxCell id="uc1A" value="UC-1A&lt;br&gt;Отметить серию&lt;br&gt;просмотренной" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="158" y="184" width="276" height="76" />
+        </mxCell>
+        <mxCell id="uc1B" value="UC-1B&lt;br&gt;Снять отметку&lt;br&gt;о просмотре серии" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="492" y="184" width="276" height="76" />
+        </mxCell>
+        <mxCell id="e6" source="uc1A" target="uc1" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.28;entryY=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" source="uc1B" target="uc1" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;entryX=0.72;entryY=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Администратор" id="p4">
+    <mxGraphModel grid="1" page="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" value="Трекер сериалов" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;verticalAlign=top;spacingTop=10;fillColor=none;strokeColor=#000000;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="130" y="8" width="678" height="414" />
+        </mxCell>
+        <mxCell id="actor" value="Администратор" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="27" y="153" width="46" height="74" />
+        </mxCell>
+        <mxCell id="uc10" value="UC-10&lt;br&gt;Управление карточками сериалов" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="288" y="50" width="365" height="69" />
+        </mxCell>
+        <mxCell id="e5" source="actor" target="uc10" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc11" value="UC-11&lt;br&gt;Модерировать обсуждение серии" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="288" y="135" width="365" height="69" />
+        </mxCell>
+        <mxCell id="e7" source="actor" target="uc11" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc12" value="UC-12&lt;br&gt;Рассмотреть заявку&lt;br&gt;на исправление каталога" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="288" y="220" width="365" height="69" />
+        </mxCell>
+        <mxCell id="e9" source="actor" target="uc12" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uc13" value="UC-13&lt;br&gt;Управление учётными записями" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;ellipse;strokeColor=#000000;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="288" y="305" width="365" height="69" />
+        </mxCell>
+        <mxCell id="e11" source="actor" target="uc13" edge="1" parent="1" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#000000;strokeColor=#000000;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
